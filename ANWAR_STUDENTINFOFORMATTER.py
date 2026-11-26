@@ -4,11 +4,11 @@ last_name = input("Enter last name: ")
 section = input("Enter section: ")
 favorite_subject = input("Enter favorite subject: ")
 
-full_name = first_name + " " + last_name
+full_name = first_name.strip().title() + " " + last_name.strip().title()
 
 print("Formatted Output:")
 print("Name:", full_name)
-print("Name Code:", full_name)
-print("Section:", section)
-print("Favorite Subject:", favorite_subject)
+print("Name Code:", full_name.upper())
+print("Section:", section.strip().upper())
+print("Favorite Subject:", favorite_subject.strip().title())
 print("Character Count:", len(full_name))
